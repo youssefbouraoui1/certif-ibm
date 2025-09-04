@@ -1,0 +1,18 @@
+Creating API key my_first_key under 5be0803976a14c43a0c816a564e68544 as G137393892@um5.ac.ma...
+OK
+API key my_first_key was created
+
+Please preserve the API key! It cannot be retrieved after it's created.
+
+ID                   ApiKey-f52a9046-decc-4e6a-955f-ecb9d6ec7273
+Name                 my_first_key
+Description          -
+Locked               false
+CRN                  crn:v1:bluemix:public:iam-identity::a/5be0803976a14c43a0c816a564e68544F::apikey:ApiKey-f52a9046-decc-4e6a-955f-ecb9d6ec7273
+Created At           2025-03-18T15:09+0000
+Version              1-cdae4fc6b55d6b6f144f1a1d710de764
+Disabled             false
+Leaked               false
+Action when leaked   disable
+Session supported    false
+API Key              VCVSNbbLM56wJ-j1TAuLQPo9zdF8G1CJZ2HcBRL1R4wr
